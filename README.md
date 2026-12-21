@@ -6,7 +6,7 @@
 - 🌱 Currently improving my skills in **Full-Stack Development, Software Engineering, and Quality Assurance.**
 - 💻 Interested in building web applications and exploring AI application development.
 - 🤝 Open to collaboration, learning opportunities, and internship opportunities.
-- 📫 Reach me through [LinkedIn](https://linkedin.com/in/j-m-u-niruni-prabhasha-a42668343).
+- 📫 Reach me at [nirunijayamaha0218@gmail.com](mailto:nirunijayamaha0218@gmail.com).
 
 ### Connect with me:
 
