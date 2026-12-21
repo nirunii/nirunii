@@ -16,7 +16,6 @@
 
 JavaScript • React • Next.js • Node.js • Express.js • HTML5 • CSS3 • PostgreSQL • MySQL • Git • GitHub • Postman • Selenium • Figma
 
-### GitHub Stats:
 
 ### GitHub Stats:
 
