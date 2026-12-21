@@ -10,8 +10,17 @@
 
 ### Connect with me:
 
-[LinkedIn](https://linkedin.com/in/j-m-u-niruni-prabhasha-a42668343) • [GitHub](https://github.com/nirunii) • [Portfolio](https://nirunii.github.io/)
-
+<p align="left">
+  <a href="https://linkedin.com/in/j-m-u-niruni-prabhasha-a42668343" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-2B1042?style=for-the-badge&logo=linkedin&logoColor=FCF5FA" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/nirunii" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-6D28D9?style=for-the-badge&logo=github&logoColor=FCF5FA" alt="GitHub" />
+  </a>
+  <a href="https://nirunii.github.io/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-EADCF0?style=for-the-badge&logo=googlechrome&logoColor=2B1042" alt="Portfolio" />
+  </a>
+</p>
 ### Languages and Tools:
 
 JavaScript • React • Next.js • Node.js • Express.js • HTML5 • CSS3 • PostgreSQL • MySQL • Git • GitHub • Postman • Selenium • Figma
