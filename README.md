@@ -20,6 +20,6 @@ JavaScript • React • Next.js • Node.js • Express.js • HTML5 • CSS3 �
 ### GitHub Stats:
 
 <p align="left">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=nirunii&show_icons=true&hide_rank=true&bg_color=E6DEFA&title_color=5A3FD0&text_color=1E1838&icon_color=5A3FD0&border_color=FFD6C8" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nirunii&layout=compact&bg_color=E6DEFA&title_color=5A3FD0&text_color=1E1838&border_color=FFD6C8" alt="Most Used Languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=nirunii&show_icons=true&hide_rank=true&bg_color=FCF5FA&title_color=2B1042&text_color=2B1042&icon_color=6D28D9&border_color=EADCF0" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nirunii&layout=compact&bg_color=FCF5FA&title_color=2B1042&text_color=2B1042&border_color=EADCF0" alt="Most Used Languages" />
 </p>
